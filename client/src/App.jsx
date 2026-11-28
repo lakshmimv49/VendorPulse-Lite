@@ -9,7 +9,7 @@ function App() {
   const [promisedDate, setPromisedDate] = useState("");
   const [message, setMessage] = useState("");
 
-  const API = "http://localhost:5000/api/orders";
+  const API = "https://vendorpulse-lite.onrender.com/api/orders";
 const totalOrders = orders.length;
 
 const deliveredOrders = orders.filter(
